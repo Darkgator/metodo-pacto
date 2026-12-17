@@ -30,3 +30,7 @@ Método de desenvolvimento com agentes. A reengenharia incremental foi entregue 
 - T1 usa a menor prova curta suficiente; T2 verifica riscos da fatia; T3 exige smoke quando houver comportamento executável.
 - Prove o resultado esperado; em bug, busque caminhos irmãos pela causa e comportamento, não só pelo nome, sem auditoria global. Preserve o aceite e os testes. Integrações alteradas exigem prova da fronteira afetada, sem dados sensíveis.
 - Regras exigem causa e necessidade demonstradas, por recorrência ou risco grave confirmado. Prefira correção ou teste; registre no PLAN apenas decisões, tentativas e próximos passos que precisem sobreviver à sessão.
+
+## Nomes de arquivos e pastas
+
+- Para novos nomes ou renomeações, use apenas letras sem acentos, algarismos, traço (-), colchetes ([ ]) e ponto (.). Não use espaços, vírgulas, sublinhados ou outros caracteres especiais. Preserve nomes existentes até que uma renomeação e seus ajustes de referência sejam autorizados.
